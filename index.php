@@ -81,7 +81,7 @@ $totalProducts = count($productData);
 
 <div class="container">
 
-    <!-- Created by Rahul Kumar -->
+    <!-- Email: rahulanuofficial@gmail.com -->
 
     <div class="card">
         <h2>Greeting Dashboard</h2>
